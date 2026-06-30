@@ -1,4 +1,5 @@
-import { useRef, ReactNode, MouseEvent } from "react"
+import { useRef } from "react"
+import type { ReactNode, MouseEvent } from "react"
 import { gsap } from "gsap"
 
 interface RippleButtonProps {
